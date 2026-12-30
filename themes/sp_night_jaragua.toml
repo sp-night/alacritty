@@ -21,7 +21,7 @@
 [colors.primary]
 background        = "#0c100d"
 foreground        = "#d3dad5"
-dim_foreground    = "#868b87"
+dim_foreground    = "#9ca19d"
 bright_foreground = "#e7eee9"
 
 # The signature colour, with dark text inside it.
@@ -32,7 +32,7 @@ text   = "#050806"
 # Vi mode is a different mode, not a dimmer one, so the cursor changes hue rather
 # than brightness. Blue is the system accent everywhere else in this theme.
 [colors.vi_mode_cursor]
-cursor = "#6e92de"
+cursor = "#789dea"
 text   = "#050806"
 
 [colors.selection]
@@ -67,27 +67,27 @@ foreground = "#d3dad5"
 
 [colors.line_indicator]
 background = "#050806"
-foreground = "#868b87"
+foreground = "#9ca19d"
 
 # The 16 ANSI colours. [colors.dim] is deliberately absent: the palette has no
 # measured dim ladder, and a project that gates on contrast should not ship a
 # third set of colours nobody checked. Alacritty derives faint text on its own.
 [colors.normal]
 black   = "#050806"
-red     = "#ea5d5d"
+red     = "#ea7774"
 green   = "#79d488"
 yellow  = "#f5c66b"
-blue    = "#6e92de"
-magenta = "#b094e2"
+blue    = "#789dea"
+magenta = "#b99eea"
 cyan    = "#60bfb8"
-white   = "#868b87"
+white   = "#9ca19d"
 
 [colors.bright]
-black   = "#707471"
-red     = "#ff716f"
+black   = "#838784"
+red     = "#ff8a86"
 green   = "#8ce99b"
 yellow  = "#ffdc9c"
-blue    = "#80a5f2"
-magenta = "#c3a7f6"
+blue    = "#8ab0fe"
+magenta = "#ccb0fe"
 cyan    = "#73d2cb"
 white   = "#e7eee9"

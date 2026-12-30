@@ -19,75 +19,75 @@
 # and it is set to the same value `ansi.bright_white` now carries, which is what
 # keeps bold text and bright white from disagreeing about what "brighter" means.
 [colors.primary]
-background        = "#1c1e20"
-foreground        = "#c7cdd6"
-dim_foreground    = "#8d949f"
-bright_foreground = "#dae1ea"
+background        = "#141618"
+foreground        = "#d0d6df"
+dim_foreground    = "#9ca4af"
+bright_foreground = "#e4eaf3"
 
 # The signature colour, with dark text inside it.
 [colors.cursor]
-cursor = "#e3a068"
-text   = "#151719"
+cursor = "#f3a562"
+text   = "#0d0f10"
 
 # Vi mode is a different mode, not a dimmer one, so the cursor changes hue rather
 # than brightness. Blue is the system accent everywhere else in this theme.
 [colors.vi_mode_cursor]
-cursor = "#7993cb"
-text   = "#151719"
+cursor = "#829fdf"
+text   = "#0d0f10"
 
 [colors.selection]
-background = "#313436"
-text       = "#c7cdd6"
+background = "#2d2f31"
+text       = "#d0d6df"
 
 # Search. Every hit takes the match colour, and the one the cursor is on takes the
 # signature colour, so the position is never lost among the others.
 [colors.search.matches]
-background = "#e7cb8a"
-foreground = "#151719"
+background = "#ebce8a"
+foreground = "#0d0f10"
 
 [colors.search.focused_match]
-background = "#e3a068"
-foreground = "#151719"
+background = "#f3a562"
+foreground = "#0d0f10"
 
 # A hint label reads left to right, so the character to press next is loud and the
 # rest of the label stays on concrete.
 [colors.hints.start]
-background = "#e3a068"
-foreground = "#151719"
+background = "#f3a562"
+foreground = "#0d0f10"
 
 [colors.hints.end]
-background = "#26282a"
-foreground = "#c7cdd6"
+background = "#1f2123"
+foreground = "#d0d6df"
 
 # The search prompt and the URI preview sit on exposed concrete; the line and
 # column readout recedes into the deepest surface.
 [colors.footer_bar]
-background = "#26282a"
-foreground = "#c7cdd6"
+background = "#1f2123"
+foreground = "#d0d6df"
 
 [colors.line_indicator]
-background = "#151719"
-foreground = "#8d949f"
+background = "#0d0f10"
+foreground = "#9ca4af"
 
 # The 16 ANSI colours. [colors.dim] is deliberately absent: the palette has no
 # measured dim ladder, and a project that gates on contrast should not ship a
 # third set of colours nobody checked. Alacritty derives faint text on its own.
 [colors.normal]
-black   = "#151719"
-red     = "#d87676"
-green   = "#9acaa2"
-yellow  = "#e7cb8a"
-blue    = "#7993cb"
-magenta = "#af97d3"
-cyan    = "#77babf"
-white   = "#8d949f"
+black   = "#0d0f10"
+red     = "#ea7f7f"
+green   = "#98d4a3"
+yellow  = "#ebce8a"
+blue    = "#829fdf"
+magenta = "#bca1e5"
+cyan    = "#73c2c8"
+white   = "#9ca4af"
 
 [colors.bright]
-black   = "#767d88"
-red     = "#ed8988"
-green   = "#addeb5"
-yellow  = "#fbdf9d"
-blue    = "#8ba6df"
-magenta = "#c2aae7"
-cyan    = "#8acdd2"
-white   = "#dae1ea"
+black   = "#838a95"
+red     = "#ff9291"
+green   = "#abe8b6"
+yellow  = "#ffe29d"
+blue    = "#94b2f3"
+magenta = "#cfb4f9"
+cyan    = "#86d5db"
+white   = "#e4eaf3"
